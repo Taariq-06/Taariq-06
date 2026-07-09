@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Taariq Charles 👋
 
-<!--
-**Taariq-06/Taariq-06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Unisa and self-taught web developer,
+working through [The Odin Project](https://www.theodinproject.com/)'s
+Full Stack JavaScript path.
 
-Here are some ideas to get you started:
+**A rule I code by:** I write every line of my project code myself.
+AI is a mentor I ask questions — never a ghostwriter. Everything I
+build is public here, including the rough early work, because the
+trajectory is the point.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+- 🔨 Building through Odin Foundations — JavaScript, HTML, CSS
+- 🎓 BSc Computer Science (expected 2027) — coursework in computer
+  graphics (Three.js/GLSL), operating systems, theory of computation
+- 💊 Working 4 days/week as a pharmacist assistant while I make
+  the switch
+
+### Stack so far
+`JavaScript` `HTML` `CSS` `Git` — with `C++` and `Python` from university
+
+📫 [LinkedIn](https://www.linkedin.com/in/taariq-charles/) · Cape Town, South Africa
